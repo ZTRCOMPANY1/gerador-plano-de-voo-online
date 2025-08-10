@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Plano de Voo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <h1>Gerador de Plano de Voo</h1>
+
+    <div class="form">
+        <label>Origem (ICAO/IATA ou lat,lon):</label>
+        <input type="text" id="origem" placeholder="Ex: SBGR ou 23.435,-46.473">
+
+        <label>Destino (ICAO/IATA ou lat,lon):</label>
+        <input type="text" id="destino" placeholder="Ex: SBRJ ou -22.910,-43.163">
+
+        <label>Consumo (litros/hora):</label>
+        <input type="number" id="consumo" value="240" step="1">
+
+        <label>Velocidade (km/h):</label>
+        <input type="number" id="velocidade" value="850" step="1">
+
+        <button onclick="gerarPlano()">Gerar Plano</button>
+    </div>
+
+    <div id="resultado"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
